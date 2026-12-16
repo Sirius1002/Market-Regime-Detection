@@ -1,2 +1,4 @@
 # Market-Regime-Detection
-Our end goal  Build a Python-based research application that analyses historical market data, identifies statistically distinct market conditions, visualises them and evaluates how those conditions differ
+Can  I teach a computer to recognise whether the market is behaving calmly, experiencing high volatility, trending upward, or going through a difficult period?
+
+We'll use approximately 10 years of NIFTY 50 historical data.
